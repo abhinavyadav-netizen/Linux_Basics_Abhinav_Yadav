@@ -10,13 +10,13 @@ viewing files, searching, archiving, downloading, permissions and environment va
 | Path | What it is |
 |------|------------|
 | `linux_basics.sh` | Script that runs all 12 tasks and saves the output of each one |
-| `outputs/task01.txt` … `task12.txt` | Terminal output of each task |
-| `screenshots/task01.png` … `task12.png` | Terminal screenshots of each task |
+| `screenshots/` | Ubuntu terminal screenshots of all 12 tasks |
+| `work_files/` | Files created by the tasks (test_dir, test_dir.zip, unzipped_dir, sample.txt, secure.txt) |
 | `Linux_Basics_Abhinav_Yadav.docx` | Documentation: commands, explanations and screenshots |
 
 ## How to run
 
-Tested on Ubuntu 24.04 (WSL2).
+Tested on Ubuntu 24.04 (WSL2, Windows Terminal).
 
 ```bash
 sudo apt-get install -y zip unzip wget   # if not already installed

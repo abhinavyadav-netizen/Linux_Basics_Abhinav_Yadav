@@ -1,8 +1,0 @@
-===== Task 12: Set environment variable MY_VAR with export =====
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ export MY_VAR="Hello, Linux!"
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ echo $MY_VAR
-Hello, Linux!
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ printenv MY_VAR
-Hello, Linux!
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ bash -c 'echo "Child process sees: $MY_VAR"'
-Child process sees: Hello, Linux!

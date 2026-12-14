@@ -1,5 +1,0 @@
-===== Task 2: Create an empty file example.txt inside test_dir =====
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ touch test_dir/example.txt
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l test_dir
-total 0
--rw-r--r-- 1 apna-naam apna-naam 0 Dec 14 04:53 example.txt

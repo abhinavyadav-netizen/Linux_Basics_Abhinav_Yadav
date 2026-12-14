@@ -1,7 +1,0 @@
-===== Task 6: Last 5 lines of /etc/passwd with tail =====
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ tail -n 5 /etc/passwd
-systemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin
-uuidd:x:103:103::/run/uuidd:/usr/sbin/nologin
-landscape:x:104:105::/var/lib/landscape:/usr/sbin/nologin
-polkitd:x:990:990:User for polkitd:/:/usr/sbin/nologin
-apna-naam:x:1000:1000:ukg,,,:/home/apna-naam:/bin/bash

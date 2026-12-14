@@ -1,5 +1,0 @@
-===== Task 7: Find lines containing root in /etc/passwd =====
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ grep root /etc/passwd
-root:x:0:0:root:/root:/bin/bash
-apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ grep -n -c root /etc/passwd
-1
