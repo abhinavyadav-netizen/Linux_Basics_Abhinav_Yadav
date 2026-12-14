@@ -1,0 +1,119 @@
+linux_basics.sh: line 1: ﻿#!/usr/bin/env: No such file or directory
+===== Task 1: Create a directory named test_dir =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ mkdir test_dir
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -ld test_dir
+drwxr-xr-x 2 apna-naam apna-naam 4096 Dec 14 04:53 test_dir
+===== Task 2: Create an empty file example.txt inside test_dir =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ touch test_dir/example.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l test_dir
+total 0
+-rw-r--r-- 1 apna-naam apna-naam 0 Dec 14 04:53 example.txt
+===== Task 3: Rename example.txt to renamed_example.txt =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ mv test_dir/example.txt test_dir/renamed_example.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l test_dir
+total 0
+-rw-r--r-- 1 apna-naam apna-naam 0 Dec 14 04:53 renamed_example.txt
+===== Task 4: Display /etc/passwd with cat =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ cat /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
+systemd-timesync:x:996:996:systemd Time Synchronization:/:/usr/sbin/nologin
+dhcpcd:x:100:65534:DHCP Client Daemon,,,:/usr/lib/dhcpcd:/bin/false
+messagebus:x:101:101::/nonexistent:/usr/sbin/nologin
+syslog:x:102:102::/nonexistent:/usr/sbin/nologin
+systemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin
+uuidd:x:103:103::/run/uuidd:/usr/sbin/nologin
+landscape:x:104:105::/var/lib/landscape:/usr/sbin/nologin
+polkitd:x:990:990:User for polkitd:/:/usr/sbin/nologin
+apna-naam:x:1000:1000:ukg,,,:/home/apna-naam:/bin/bash
+===== Task 5: First 5 lines of /etc/passwd with head =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ head -n 5 /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+===== Task 6: Last 5 lines of /etc/passwd with tail =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ tail -n 5 /etc/passwd
+systemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin
+uuidd:x:103:103::/run/uuidd:/usr/sbin/nologin
+landscape:x:104:105::/var/lib/landscape:/usr/sbin/nologin
+polkitd:x:990:990:User for polkitd:/:/usr/sbin/nologin
+apna-naam:x:1000:1000:ukg,,,:/home/apna-naam:/bin/bash
+===== Task 7: Find lines containing root in /etc/passwd =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ grep root /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ grep -n -c root /etc/passwd
+1
+===== Task 8: Compress test_dir into test_dir.zip =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ zip -r test_dir.zip test_dir
+  adding: test_dir/ (stored 0%)
+  adding: test_dir/renamed_example.txt (stored 0%)
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l test_dir.zip
+-rw-r--r-- 1 apna-naam apna-naam 352 Dec 14 04:53 test_dir.zip
+===== Task 9: Unzip test_dir.zip into unzipped_dir =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ unzip test_dir.zip -d unzipped_dir
+Archive:  test_dir.zip
+   creating: unzipped_dir/test_dir/
+ extracting: unzipped_dir/test_dir/renamed_example.txt  
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -lR unzipped_dir
+unzipped_dir:
+total 4
+drwxr-xr-x 2 apna-naam apna-naam 4096 Dec 14 04:53 test_dir
+
+unzipped_dir/test_dir:
+total 0
+-rw-r--r-- 1 apna-naam apna-naam 0 Dec 14 04:53 renamed_example.txt
+===== Task 10: Download a file with wget =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ wget -nv -O sample.txt https://www.w3.org/TR/2003/REC-PNG-20031110/iso_8859-1.txt
+2026-12-14 04:53:21 URL:https://www.w3.org/TR/2003/REC-PNG-20031110/iso_8859-1.txt [6121] -> "sample.txt" [1]
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l sample.txt
+-rw-r--r-- 1 apna-naam apna-naam 6121 Nov  7  2003 sample.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ head -n 8 sample.txt
+The following are the graphical (non-control) characters defined by
+ISO 8859-1 (1987).  Descriptions in words aren't all that helpful,
+but they're the best we can do in text.  A graphics file illustrating
+the character set should be available from the same archive as this
+file.
+
+Hex Description                 Hex Description
+
+===== Task 11: Create secure.txt and make it read-only for everyone =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ echo "This file is read-only" > secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l secure.txt
+-rw-r--r-- 1 apna-naam apna-naam 23 Dec 14 04:53 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ chmod 444 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l secure.txt
+-r--r--r-- 1 apna-naam apna-naam 23 Dec 14 04:53 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ stat -c "%A %a %n" secure.txt
+-r--r--r-- 444 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ echo "try to change" > secure.txt
+linux_basics.sh: line 32: secure.txt: Permission denied
+===== Task 12: Set environment variable MY_VAR with export =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ export MY_VAR="Hello, Linux!"
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ echo $MY_VAR
+Hello, Linux!
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ printenv MY_VAR
+Hello, Linux!
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ bash -c 'echo "Child process sees: $MY_VAR"'
+Child process sees: Hello, Linux!
+
+All tasks done. Outputs saved in /home/apna-naam/Linux_Basics/outputs
+linux_basics.sh: line 98: $'\r': command not found

@@ -1,0 +1,13 @@
+===== Task 9: Unzip test_dir.zip into unzipped_dir =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ unzip test_dir.zip -d unzipped_dir
+Archive:  test_dir.zip
+   creating: unzipped_dir/test_dir/
+ extracting: unzipped_dir/test_dir/renamed_example.txt  
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -lR unzipped_dir
+unzipped_dir:
+total 4
+drwxr-xr-x 2 apna-naam apna-naam 4096 Dec 14 04:53 test_dir
+
+unzipped_dir/test_dir:
+total 0
+-rw-r--r-- 1 apna-naam apna-naam 0 Dec 14 04:53 renamed_example.txt

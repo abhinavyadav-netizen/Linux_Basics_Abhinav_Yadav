@@ -1,0 +1,14 @@
+===== Task 10: Download a file with wget =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ wget -nv -O sample.txt https://www.w3.org/TR/2003/REC-PNG-20031110/iso_8859-1.txt
+2026-12-14 04:53:21 URL:https://www.w3.org/TR/2003/REC-PNG-20031110/iso_8859-1.txt [6121] -> "sample.txt" [1]
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l sample.txt
+-rw-r--r-- 1 apna-naam apna-naam 6121 Nov  7  2003 sample.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ head -n 8 sample.txt
+The following are the graphical (non-control) characters defined by
+ISO 8859-1 (1987).  Descriptions in words aren't all that helpful,
+but they're the best we can do in text.  A graphics file illustrating
+the character set should be available from the same archive as this
+file.
+
+Hex Description                 Hex Description
+

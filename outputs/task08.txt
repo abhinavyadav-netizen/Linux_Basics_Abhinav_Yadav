@@ -1,0 +1,6 @@
+===== Task 8: Compress test_dir into test_dir.zip =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ zip -r test_dir.zip test_dir
+  adding: test_dir/ (stored 0%)
+  adding: test_dir/renamed_example.txt (stored 0%)
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l test_dir.zip
+-rw-r--r-- 1 apna-naam apna-naam 352 Dec 14 04:53 test_dir.zip

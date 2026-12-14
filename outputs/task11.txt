@@ -1,0 +1,11 @@
+===== Task 11: Create secure.txt and make it read-only for everyone =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ echo "This file is read-only" > secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l secure.txt
+-rw-r--r-- 1 apna-naam apna-naam 23 Dec 14 04:53 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ chmod 444 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -l secure.txt
+-r--r--r-- 1 apna-naam apna-naam 23 Dec 14 04:53 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ stat -c "%A %a %n" secure.txt
+-r--r--r-- 444 secure.txt
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ echo "try to change" > secure.txt
+linux_basics.sh: line 32: secure.txt: Permission denied

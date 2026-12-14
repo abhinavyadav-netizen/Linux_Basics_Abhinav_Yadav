@@ -1,0 +1,4 @@
+===== Task 1: Create a directory named test_dir =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ mkdir test_dir
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ ls -ld test_dir
+drwxr-xr-x 2 apna-naam apna-naam 4096 Dec 14 04:53 test_dir

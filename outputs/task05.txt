@@ -1,0 +1,7 @@
+===== Task 5: First 5 lines of /etc/passwd with head =====
+apna-naam@DESKTOP-S7INC40:~/linux_basics_work$ head -n 5 /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
